@@ -1,15 +1,25 @@
-# Nana Bruce — artist portfolio
+# Nana Bruce — artist website
 
-Static portfolio site for **Nana Bruce**, figurative and portrait painter based in Accra, Ghana.
+Static multi-page site for **Nana Bruce**, figurative and portrait painter based in Accra, Ghana. No build step.
 
-- `index.html` — page structure (hero, works, exhibition, about, quotes, contact)
-- `styles.css` — design tokens and layout
-- `script.js` — works data, filters, lightbox, exhibition rail, quote rotator
-- `assets/works/` — paintings
-- `assets/exhibition/` — installation views from *Meet Your Shadows*, Gallery 1957, Accra
+## Pages
+| File | Page |
+|---|---|
+| `index.html` | Home: full-screen slideshow, intro, three featured works, exhibition feature, quotes, about teaser, call to action |
+| `works.html` | Full archive with filters (All / Studio 2026 / Shadow works) and grid or list view |
+| `work.html?w=<slug>` | Single painting: details, artist's note, enquire, share, previous/next, related works |
+| `exhibition.html` | *Meet Your Shadows*, Gallery 1957, Accra: installation views and works in the show |
+| `about.html` | Biography, practice, timeline, quotes |
+| `contact.html` | Enquiry form (sends via Instagram DM, or email if one is set) |
+| `404.html` | Not-found page |
 
-## Editing works
-Add or change entries in the `WORKS` array at the top of `script.js` (`file`, `title`, `size`, `year`, `group`, `note`, `alt`) and drop the image in `assets/works/`.
+## Editing content
+- **Paintings:** edit the `WORKS` array in `data.js`, and put the image in `assets/works/<slug>.jpg`.
+- **Homepage featured works (3):** `FEATURED` in `data.js`.
+- **Homepage slideshow:** `HERO` in `data.js`.
+- **Email enquiries:** set `EMAIL` near the top of `main.js` and the contact form switches from Instagram to email.
+
+Shared styles are in `styles.css` and shared behaviour in `main.js`.
 
 ## Run locally
 ```bash
@@ -17,4 +27,4 @@ python3 -m http.server 8000
 ```
 
 ## Deploy
-No build step. Import the repo on Vercel (framework preset: *Other*) or enable GitHub Pages on the `main` branch.
+Import the repo on Vercel (framework preset: *Other*) or enable GitHub Pages on `main`. `404.html` is picked up automatically by both.

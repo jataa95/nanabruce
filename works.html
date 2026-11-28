@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Works — Nana Bruce</title>
+  <meta name="description" content="The complete archive of paintings by Nana Bruce: studio works from 2026 and the shadow works." />
+  <meta name="theme-color" content="#111113" />
+  <meta property="og:title" content="Works — Nana Bruce" />
+  <meta property="og:description" content="The complete archive of paintings by Nana Bruce: studio works from 2026 and the shadow works." />
+  <meta property="og:image" content="assets/works/shadow-red-sofa.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%23e0662a'/><text x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-style='italic' fill='white'>nb</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="works">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <a href="index.html" class="brand" aria-label="Nana Bruce — home">
+      <span class="brand-mark">nb</span><span class="brand-name">Nana Bruce</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="works.html" aria-current="page">Works</a><a href="exhibition.html">Exhibition</a><a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Enquire</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </header>
+  <div class="menu" id="menu" aria-hidden="true">
+    <ul class="menu-links"><li><a href="index.html"><small>01</small>Home</a></li><li><a href="works.html" aria-current="page"><small>02</small>Works</a></li><li><a href="exhibition.html"><small>03</small>Exhibition</a></li><li><a href="about.html"><small>04</small>About</a></li><li><a href="contact.html"><small>05</small>Contact</a></li></ul>
+    <div class="menu-foot"><span>Accra, Ghana</span><a href="https://www.instagram.com/artbynanabruce/" target="_blank" rel="noopener">Instagram ↗</a></div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero wrap">
+      <p class="kicker reveal">Archive</p>
+      <div class="page-hero-row">
+        <h1 class="reveal">Works<sup data-count></sup></h1>
+        <p class="lede reveal">Studio paintings from 2026 and the shadow works, all acrylic on canvas. Select a painting to see it in detail.</p>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Filter works">
+          <button class="chip" data-filter="all" aria-pressed="true">All <sup></sup></button>
+          <button class="chip" data-filter="studio" aria-pressed="false">Studio 2026 <sup></sup></button>
+          <button class="chip" data-filter="shadow" aria-pressed="false">Shadow works <sup></sup></button>
+        </div>
+        <div class="views" role="group" aria-label="View">
+          <button class="chip" data-view="grid" aria-pressed="true">Grid</button>
+          <button class="chip" data-view="list" aria-pressed="false">List</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="archive wrap">
+      <div class="masonry" id="masonry"></div>
+      <div class="list" id="list"></div>
+    </section>
+
+    <section class="cta sec">
+      <div class="wrap">
+        <h2 class="reveal">See something<br /><em>you love?</em></h2>
+        <div class="row reveal"><a class="btn btn-ink" href="contact.html">Make an enquiry <span class="arr">→</span></a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <p class="footer-blurb">Paintings of everyday life, love, and <em>the shadows</em> that follow us home.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="works.html">Works</a></li><li><a href="exhibition.html">Exhibition</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul><li><a href="https://www.instagram.com/artbynanabruce/" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="https://www.threads.net/@artbynanabruce" target="_blank" rel="noopener">Threads ↗</a></li></ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul><li>Accra, Ghana</li><li><a href="contact.html">Make an enquiry</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">Nana <em>Bruce</em></div>
+      <div class="footer-base">
+        <span>© <span data-year></span> Nana Bruce. All artworks © the artist.</span>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

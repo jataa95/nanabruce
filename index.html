@@ -1,208 +1,182 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nana Bruce — Figurative Painter, Accra</title>
-  <meta name="description" content="Nana Bruce (b. 1988) is a figurative and portrait artist based in Accra, Ghana, painting everyday life, love and the shadows we carry in thick, expressive acrylic." />
+  <meta name="description" content="Nana Bruce (b. 1988) is a figurative and portrait artist based in Accra, Ghana, painting everyday life, love and the shadows we carry." />
+  <meta name="theme-color" content="#111113" />
   <meta property="og:title" content="Nana Bruce — Figurative Painter, Accra" />
-  <meta property="og:description" content="Paintings of everyday life, love and the shadows we carry." />
-  <meta property="og:image" content="assets/works/shadow-red-rose.jpg" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2316130f'/><text x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-style='italic' fill='%23e0662a'>nb</text></svg>" />
+  <meta property="og:description" content="Nana Bruce (b. 1988) is a figurative and portrait artist based in Accra, Ghana, painting everyday life, love and the shadows we carry." />
+  <meta property="og:image" content="assets/works/shadow-red-sofa.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%23e0662a'/><text x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-style='italic' fill='white'>nb</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <a class="skip" href="#works">Skip to works</a>
-
-  <header class="nav" id="top">
-    <a href="#top" class="brand" aria-label="Nana Bruce — home">
-      <span class="brand-mark">nb</span>
-      <span class="brand-name">Nana Bruce</span>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav nav--over">
+    <a href="index.html" class="brand" aria-label="Nana Bruce — home">
+      <span class="brand-mark">nb</span><span class="brand-name">Nana Bruce</span>
     </a>
-    <nav class="nav-links" id="navLinks" aria-label="Primary">
-      <a href="#works">Works</a>
-      <a href="#exhibition">Exhibition</a>
-      <a href="#about">About</a>
-      <a href="#words">Words</a>
-      <a href="#contact" class="nav-cta">Enquire</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="works.html">Works</a><a href="exhibition.html">Exhibition</a><a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Enquire</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span>
-    </button>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </header>
+  <div class="menu" id="menu" aria-hidden="true">
+    <ul class="menu-links"><li><a href="index.html" aria-current="page"><small>01</small>Home</a></li><li><a href="works.html"><small>02</small>Works</a></li><li><a href="exhibition.html"><small>03</small>Exhibition</a></li><li><a href="about.html"><small>04</small>About</a></li><li><a href="contact.html"><small>05</small>Contact</a></li></ul>
+    <div class="menu-foot"><span>Accra, Ghana</span><a href="https://www.instagram.com/artbynanabruce/" target="_blank" rel="noopener">Instagram ↗</a></div>
+  </div>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-text">
-        <p class="eyebrow reveal">Figurative &amp; portrait painter — Accra, Ghana</p>
-        <h1 class="hero-title reveal">
-          <span>Nana</span>
-          <span class="indent"><em>Bruce</em></span>
-        </h1>
-        <p class="hero-lede reveal">“This observer is worried…” — paintings of everyday life, love, and the shadows that follow us home.</p>
-        <div class="hero-actions reveal">
-          <a href="#works" class="btn btn-solid">View the works</a>
-          <a href="#exhibition" class="btn btn-line">Meet Your Shadows</a>
+  <main id="main">
+
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-slides" id="heroSlides">
+        <img class="active" src="assets/works/shadow-red-sofa.jpg" alt="" fetchpriority="high" />
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="kicker light fade-up" style="animation-delay:.2s">Figurative painter · Accra, Ghana</p>
+        <h1 class="hero-name"><span class="line"><span>Nana</span></span><span class="line"><span><em>Bruce</em></span></span></h1>
+        <div class="hero-bottom fade-up">
+          <p class="hero-lede">Paintings of everyday life, love, and the shadows that follow us home.</p>
+          <div class="hero-actions">
+            <a class="btn btn-ember" href="works.html">Explore the works <span class="arr">→</span></a>
+            <a class="btn btn-ghost" href="exhibition.html">Meet Your Shadows</a>
+          </div>
         </div>
       </div>
-      <figure class="hero-art reveal">
-        <div class="frame cast">
-          <img src="assets/works/shadow-red-rose.jpg" alt="Painting of a kneeling woman holding a red rose, her grey shadow reaching over her on the wall" width="1400" height="1243" fetchpriority="high" />
-        </div>
-        <figcaption><span>Untitled</span> — from the shadow works, acrylic on canvas</figcaption>
-      </figure>
-      <div class="hero-meta">
-        <div><strong>b. 1988</strong><span>Ghana</span></div>
-        <div><strong>2012</strong><span>Ghanatta College of Art &amp; Design</span></div>
-        <div><strong>Acrylic</strong><span>on canvas</span></div>
+      <div class="hero-foot wrap">
+        <div class="hero-caption" id="heroCaption"></div>
+        <div class="hero-progress" id="heroProgress" aria-label="Choose painting"></div>
+        <a href="#intro" class="scroll-cue"><i></i>Scroll</a>
       </div>
     </section>
 
-    <!-- MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Figurative</span><i>✺</i><span>Portraiture</span><i>✺</i><span>Acrylic on canvas</span><i>✺</i><span>Accra, Ghana</span><i>✺</i><span>Meet Your Shadows</span><i>✺</i><span>In The Name Of Love</span><i>✺</i>
-        <span>Figurative</span><i>✺</i><span>Portraiture</span><i>✺</i><span>Acrylic on canvas</span><i>✺</i><span>Accra, Ghana</span><i>✺</i><span>Meet Your Shadows</span><i>✺</i><span>In The Name Of Love</span><i>✺</i>
-      </div>
-    </div>
-
-    <!-- WORKS -->
-    <section class="section works" id="works">
-      <div class="section-head">
-        <p class="kicker">01 — Selected works</p>
-        <h2>Bodies, rooms<br /><em>&amp; their shadows</em></h2>
-        <p class="section-intro">Thick, expressive strokes of acrylic. Couples on sofas, a woman cooling off by a fan, a man holding flowers behind his back. Click any painting to see it larger.</p>
-      </div>
-
-      <div class="filters" role="tablist" aria-label="Filter works">
-        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All <sup id="countAll"></sup></button>
-        <button class="chip" data-filter="studio" role="tab" aria-selected="false">Studio 2026 <sup id="countStudio"></sup></button>
-        <button class="chip" data-filter="shadow" role="tab" aria-selected="false">Shadow works <sup id="countShadow"></sup></button>
-      </div>
-
-      <div class="grid" id="grid"></div>
-    </section>
-
-    <!-- EXHIBITION -->
-    <section class="section exhibition" id="exhibition">
-      <div class="exhibition-inner">
-        <div class="section-head light">
-          <p class="kicker">02 — Exhibition</p>
-          <h2>Meet Your <em>Shadows</em></h2>
-          <p class="section-intro">Installation views from <strong>Gallery 1957</strong>, Accra. Large canvases on charcoal walls: figures caught in raking light, each one shadowed by a second self.</p>
-        </div>
-        <div class="rail-controls">
-          <button class="rail-btn" data-dir="-1" aria-label="Previous image">←</button>
-          <button class="rail-btn" data-dir="1" aria-label="Next image">→</button>
-        </div>
-      </div>
-      <div class="rail" id="rail" tabindex="0" aria-label="Installation views, scroll horizontally">
-        <figure><img loading="lazy" src="assets/exhibition/entrance.jpg" alt="Gallery entrance with the words Meet Your Shadows on the wall and an orange painting of shadow figures" /><figcaption>Entrance — “Meet Your Shadows”</figcaption></figure>
-        <figure><img loading="lazy" src="assets/exhibition/room-1.jpg" alt="Three women walking past a doorway with their shadows on the wall" /><figcaption>Room one</figcaption></figure>
-        <figure><img loading="lazy" src="assets/exhibition/room-4.jpg" alt="Three paintings of women seen from above on peach and cream grounds" /><figcaption>Seen from above</figcaption></figure>
-        <figure><img loading="lazy" src="assets/exhibition/room-2.jpg" alt="Woman in a bathtub and a woman with headphones and pizza, hung on grey walls" /><figcaption>Bath &amp; headphones</figcaption></figure>
-        <figure><img loading="lazy" src="assets/exhibition/room-3.jpg" alt="Man standing before an ochre sofa and a couple in a lit alcove" /><figcaption>The ochre sofa</figcaption></figure>
-        <figure><img loading="lazy" src="assets/exhibition/room-6.jpg" alt="Three paintings: kneeling woman on yellow, reclining man on white sheets, woman on teal sofa" /><figcaption>Main room</figcaption></figure>
-        <figure><img loading="lazy" src="assets/exhibition/room-5.jpg" alt="Two paintings of solitary figures and long shadows on a dark corner wall" /><figcaption>Corner study</figcaption></figure>
-        <figure><img loading="lazy" src="assets/exhibition/rose-framed.jpg" alt="Framed painting of a kneeling woman holding a red rose" /><figcaption>The rose, framed</figcaption></figure>
+    <section class="intro wrap" id="intro">
+      <p class="kicker reveal">The artist</p>
+      <p class="intro-text reveal">Nana Bruce paints everyday life in Accra: couples on sofas <span class="pill"><img src="assets/works/take-my-hand.jpg" alt="" loading="lazy" /></span>, quiet rooms <span class="pill"><img src="assets/works/the-day-dreamer.jpg" alt="" loading="lazy" /></span>, and <em>the shadows</em> <span class="pill"><img src="assets/works/hope-in-love.jpg" alt="" loading="lazy" /></span> that carry a second story.</p>
+      <div class="stats">
+        <div class="stat reveal"><strong>1988</strong><span>Born in Ghana</span></div>
+        <div class="stat reveal" style="--d:.1s"><strong>2012</strong><span>Graduated, Ghanatta College of Art &amp; Design</span></div>
+        <div class="stat reveal" style="--d:.2s"><strong><b data-count>22</b><sup>works</sup></strong><span>In the online archive</span></div>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-      <div class="about-side">
-        <p class="kicker">03 — About</p>
-        <div class="portrait">
-          <img src="assets/nana-bruce.jpg" alt="Portrait of Nana Bruce in his studio" width="280" height="280" loading="lazy" />
+    <section class="featured sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="kicker reveal">Selected works</p>
+            <h2 class="reveal">Three from<br /><em>the studio</em></h2>
+          </div>
+          <a class="link-arrow reveal" href="works.html">View all <b data-count>22</b> works <i>↗</i></a>
         </div>
-        <dl class="facts">
-          <div><dt>Born</dt><dd>1988</dd></div>
-          <div><dt>Studied</dt><dd>Ghanatta College of Art &amp; Design, 2012</dd></div>
-          <div><dt>Lives &amp; works</dt><dd>Accra, Ghana</dd></div>
-          <div><dt>Medium</dt><dd>Acrylic on canvas</dd></div>
-        </dl>
-      </div>
-      <div class="about-body">
-        <h2 class="about-lead">A full‑time painter who watches the city closely and paints <em>what it feels like</em> to live in it.</h2>
-        <p>Nana Bruce is a figurative and portrait artist based in Accra, Ghana. He graduated from Ghanatta College of Art and Design in 2012 and has worked as a full‑time artist ever since. His practice starts with close observation of everyday life and the energy of the people and places around him. Through ongoing exploration, experimentation and research, he looks at the social currents shaping contemporary Ghanaian society.</p>
-        <p>His paintings carry both collective and personal stories. They give an intimate view of cultural identity, urban life and human connection. Bruce works in thick, expressive strokes of acrylic, with an impressionistic hand that conveys movement, emotion and presence. Each work is a window into the lives of the people he paints, seen by him as both artist and citizen.</p>
-        <p class="about-note">Recent bodies of work include the shadow paintings shown in <em>Meet Your Shadows</em> and the series <em>In The Name Of Love: Introspection</em>.</p>
+        <div class="featured-grid" id="featured"></div>
       </div>
     </section>
 
-    <!-- WORDS -->
-    <section class="section words" id="words">
-      <p class="kicker">04 — In his words</p>
-      <div class="quotes" id="quotes" aria-live="polite">
-        <blockquote class="quote is-active">
+    <section class="exh">
+      <div class="exh-media">
+        <img src="assets/exhibition/entrance.jpg" alt="Gallery entrance with the words Meet Your Shadows on the wall and an orange painting of shadow figures" loading="lazy" />
+        <span class="exh-badge">Exhibition</span>
+      </div>
+      <div class="exh-text">
+        <p class="kicker light reveal">Solo presentation</p>
+        <h2 class="reveal">Meet Your <em>Shadows</em></h2>
+        <p class="exh-venue reveal">Gallery 1957, Accra</p>
+        <p class="reveal">Large canvases on charcoal walls: figures caught in raking light, each one followed by a second self cast on the wall behind them.</p>
+        <div class="exh-thumbs reveal">
+          <img src="assets/exhibition/room-4.jpg" alt="" loading="lazy" />
+          <img src="assets/exhibition/room-6.jpg" alt="" loading="lazy" />
+          <img src="assets/exhibition/room-1.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="reveal"><a class="btn btn-ghost" href="exhibition.html">Visit the exhibition <span class="arr">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="In his words">
+      <div class="quotes">
+        <blockquote class="quote">
           <p>When one chooses a person over the person’s shadow, both the person and their shadow belong to that one.</p>
-          <cite>— on <em>Where Are You?</em>, 2026</cite>
+          <cite>Nana Bruce · on <em>Where Are You?</em></cite>
         </blockquote>
         <blockquote class="quote">
           <p>As the artist seeks inspiration and reasoning, so does the heart seek affection and warmth.</p>
-          <cite>— on <em>Pursuit of Love</em>, 2026</cite>
+          <cite>Nana Bruce · on <em>Pursuit of Love</em></cite>
         </blockquote>
         <blockquote class="quote">
           <p>There are many opinions of us but we can’t become everything. At the end of the day, all that matters is that… we matter!</p>
-          <cite>— on <em>We Are Enough</em>, from <em>In The Name Of Love: Introspection</em></cite>
-        </blockquote>
-        <blockquote class="quote">
-          <p>Way to start 2026. A couple watching their favourite show. Let this year be a good one.</p>
-          <cite>— studio note, 2026</cite>
+          <cite>Nana Bruce · on <em>We Are Enough</em></cite>
         </blockquote>
       </div>
-      <div class="quote-dots" id="quoteDots" role="tablist" aria-label="Choose quote"></div>
+      <div class="quote-dots" role="group" aria-label="Choose quote"></div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <p class="kicker">05 — Enquiries</p>
-      <h2 class="contact-title">Interested in a work,<br />a commission, or <em>a show?</em></h2>
-      <p class="section-intro">For availability, prices and studio visits, send Nana a message directly.</p>
-      <div class="contact-links">
-        <a class="contact-card" href="https://www.instagram.com/artbynanabruce/" target="_blank" rel="noopener">
-          <span class="cc-label">Instagram</span>
-          <span class="cc-value">@artbynanabruce</span>
-          <span class="cc-arrow">↗</span>
-        </a>
-        <a class="contact-card" href="https://www.threads.net/@artbynanabruce" target="_blank" rel="noopener">
-          <span class="cc-label">Threads</span>
-          <span class="cc-value">@artbynanabruce</span>
-          <span class="cc-arrow">↗</span>
-        </a>
-        <div class="contact-card static">
-          <span class="cc-label">Studio</span>
-          <span class="cc-value">Accra, Ghana</span>
-          <span class="cc-arrow">●</span>
+    <section class="sec">
+      <div class="wrap teaser">
+        <div class="portrait-ring reveal">
+          <svg class="ring-text" viewBox="0 0 300 300" aria-hidden="true">
+            <defs><path id="circ" d="M150,150 m-135,0 a135,135 0 1,1 270,0 a135,135 0 1,1 -270,0" /></defs>
+            <text><textPath href="#circ">Nana Bruce · Figurative painter · Accra, Ghana · </textPath></text>
+          </svg>
+          <img src="assets/nana-bruce.jpg" alt="Portrait of Nana Bruce in his studio" width="280" height="280" loading="lazy" />
+        </div>
+        <div>
+          <p class="kicker reveal">About</p>
+          <h2 class="reveal">A full‑time painter since 2012, watching the city closely and painting <em>what it feels like</em> to live in it.</h2>
+          <p class="reveal">His thick, expressive strokes of acrylic give an intimate view of cultural identity, urban life and human connection in contemporary Ghana.</p>
+          <a class="link-arrow reveal" href="about.html">Read the full story <i>↗</i></a>
         </div>
       </div>
     </section>
+
+    <section class="cta sec">
+      <div class="wrap">
+        <p class="kicker reveal">Collect</p>
+        <h2 class="reveal">Bring a painting<br /><em>home.</em></h2>
+        <p class="reveal">For availability, prices, commissions and studio visits, get in touch directly.</p>
+        <div class="row reveal">
+          <a class="btn btn-ink" href="contact.html">Make an enquiry <span class="arr">→</span></a>
+          <a class="btn btn-line" href="https://www.instagram.com/artbynanabruce/" target="_blank" rel="noopener">Follow on Instagram ↗</a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="footer">
-    <span>© <span id="year"></span> Nana Bruce. All artworks © the artist.</span>
-    <a href="#top">Back to top ↑</a>
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <p class="footer-blurb">Paintings of everyday life, love, and <em>the shadows</em> that follow us home.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="works.html">Works</a></li><li><a href="exhibition.html">Exhibition</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul><li><a href="https://www.instagram.com/artbynanabruce/" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="https://www.threads.net/@artbynanabruce" target="_blank" rel="noopener">Threads ↗</a></li></ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul><li>Accra, Ghana</li><li><a href="contact.html">Make an enquiry</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">Nana <em>Bruce</em></div>
+      <div class="footer-base">
+        <span>© <span data-year></span> Nana Bruce. All artworks © the artist.</span>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </div>
   </footer>
 
-  <!-- LIGHTBOX -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
-    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
-    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous work">←</button>
-    <figure class="lb-figure">
-      <img id="lbImg" alt="" />
-      <figcaption>
-        <h3 id="lbTitle"></h3>
-        <p id="lbMeta" class="lb-meta"></p>
-        <p id="lbNote" class="lb-note"></p>
-      </figcaption>
-    </figure>
-    <button class="lb-nav lb-next" id="lbNext" aria-label="Next work">→</button>
-  </div>
-
-  <script src="script.js"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
